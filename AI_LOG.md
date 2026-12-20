@@ -15,7 +15,10 @@
 The first version looked for photos named like `images/F1-image1.jpg`, but my photos were in folders F1 to F15 with different names. Every card showed "Photo not added yet". I found the problem by looking at my folder names in VS Code and opening the browser Network tab, which showed the file paths the browser could not find. The code was then changed twice: first to read the F folders, then to accept the `.jpg.jpg` double extension my files had. [Add anything else you noticed that was wrong.]
 
 ## A feature I wrote or rewrote myself
-[FILL IN honestly. Only you know this. Pick one real change you made, for example a CSS colour, a filter, a label or a validation rule. Write which file and function, what you changed and why. Do this before your viva.]
+Search and Filter Feature
+The website includes an interactive search and filter section with three dropdown menus: Search by Tole, Water Source, and Availability. Users can select a particular location (e.g., Raitar or Galmati), water-source type (Jar Water or Public Tap), and availability (Everyday or Every Alternate Day a Week) to find relevant water sources. Each dropdown works independently, and users can also combine multiple filters to narrow down their search results. All dropdowns are set to All by default, and a reset button allows users to clear their selections and view all available water sources again.
+
+This feature makes it easier for users to find information about local water sources quickly and efficiently.
 
 ## Notes
 - I can explain the code using `HOW_IT_WORKS.md`.
