@@ -21,7 +21,20 @@ nslookup YOUR-GITHUB-USERNAME.github.io
 Real output (paste exactly what your terminal printed; do not use example values):
 
 ```
-PASTE THE REAL nslookup OUTPUT HERE
+PS C:\Users\Admin\OneDrive\Desktop\water-finder-updated> nslookup kshitiz77-max.github.io
+Server:  dev.opt
+Address:  192.168.18.1
+
+Non-authoritative answer:
+Name:    kshitiz77-max.github.io
+Addresses:  2606:50c0:8002::153
+          2606:50c0:8003::153
+          2606:50c0:8000::153
+          2606:50c0:8001::153
+          185.199.108.153
+          185.199.111.153
+          185.199.110.153
+          185.199.109.153
 ```
 
 ### What the result means
