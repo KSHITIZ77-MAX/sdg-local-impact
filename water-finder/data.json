@@ -1,0 +1,497 @@
+[
+  {
+    "id": "f1",
+    "formNo": "F1",
+    "date": "2026-12-18",
+    "name": "Pasang store",
+    "tole": "Devi Marg",
+    "type": "Jar water",
+    "availability": "7 days a week",
+    "hours": "10 AM - 2 PM",
+    "price": 50,
+    "priceUnit": "jar",
+    "priceDescription": "Rs. 50 per Jar",
+    "quantity": "1 jar",
+    "quantityLitres": 20,
+    "unlimited": false,
+    "method": "Safe to drink",
+    "tested": "Unknown",
+    "consent": true,
+    "images": [
+      {
+        "src": "images/F1/image1.jpg",
+        "caption": "Pasang store - photo 1",
+        "alt": "Photo 1 of Pasang store in Devi Marg",
+        "file": "Pasangstore1.jpg"
+      },
+      {
+        "src": "images/F1/image2.jpg",
+        "caption": "Pasang store - photo 2",
+        "alt": "Photo 2 of Pasang store in Devi Marg",
+        "file": "Pasangstore2.jpg"
+      }
+    ]
+  },
+  {
+    "id": "f2",
+    "formNo": "F2",
+    "date": "2026-12-18",
+    "name": "Devimarg Tap",
+    "tole": "Devi Marg",
+    "type": "Public Tap",
+    "availability": "7 days a week",
+    "hours": "24 hours a day",
+    "price": 0,
+    "priceUnit": "none",
+    "priceDescription": "Nill (no price recorded)",
+    "quantity": null,
+    "quantityLitres": null,
+    "unlimited": false,
+    "method": "Boiled/Filtered",
+    "tested": "No",
+    "consent": true,
+    "images": [
+      {
+        "src": "images/F2/image1.jpg",
+        "caption": "Devimarg Tap - photo 1",
+        "alt": "Photo 1 of Devimarg Tap in Devi Marg",
+        "file": "Devimargtap1.jpg"
+      },
+      {
+        "src": "images/F2/image2.jpg",
+        "caption": "Devimarg Tap - photo 2",
+        "alt": "Photo 2 of Devimarg Tap in Devi Marg",
+        "file": "Devimargtap2.jpg"
+      }
+    ]
+  },
+  {
+    "id": "f3",
+    "formNo": "F3",
+    "date": "2026-12-18",
+    "name": "Kalika Store",
+    "tole": "Raitar",
+    "type": "Jar water",
+    "availability": "7 days a week",
+    "hours": "10 AM - 2 PM",
+    "price": 45,
+    "priceUnit": "jar",
+    "priceDescription": "Rs. 45 per Jar",
+    "quantity": "1 jar",
+    "quantityLitres": 20,
+    "unlimited": false,
+    "method": "Safe to drink",
+    "tested": "Unknown",
+    "consent": true,
+    "images": [
+      {
+        "src": "images/F3/image1.jpg",
+        "caption": "Kalika Store - photo 1",
+        "alt": "Photo 1 of Kalika Store in Raitar",
+        "file": "Kalikastore1.jpg"
+      },
+      {
+        "src": "images/F3/image2.jpg",
+        "caption": "Kalika Store - photo 2",
+        "alt": "Photo 2 of Kalika Store in Raitar",
+        "file": "Kalikastore2.jpg"
+      }
+    ]
+  },
+  {
+    "id": "f4",
+    "formNo": "F4",
+    "date": "2026-12-18",
+    "name": "Chandikaswori Marg Tap",
+    "tole": "Raitar",
+    "type": "Public Tap",
+    "availability": "7 days a week",
+    "hours": "24 hours a day",
+    "price": 0,
+    "priceUnit": "none",
+    "priceDescription": "Nill (no price recorded)",
+    "quantity": null,
+    "quantityLitres": null,
+    "unlimited": false,
+    "method": "Boiled/Filtered",
+    "tested": "No",
+    "consent": true,
+    "images": [
+      {
+        "src": "images/F4/image1.jpg",
+        "caption": "Chandikaswori Marg Tap - photo 1",
+        "alt": "Photo 1 of Chandikaswori Marg Tap in Raitar",
+        "file": "Chandikasworimargtap1.jpg"
+      },
+      {
+        "src": "images/F4/image2.jpg",
+        "caption": "Chandikaswori Marg Tap - photo 2",
+        "alt": "Photo 2 of Chandikaswori Marg Tap in Raitar",
+        "file": "Chandikasworimargtap2.jpg"
+      }
+    ]
+  },
+  {
+    "id": "f5",
+    "formNo": "F5",
+    "date": "2026-12-18",
+    "name": "Raitar ukalo Tap 1",
+    "tole": "Raitar",
+    "type": "Public Tap",
+    "availability": "Every alternate day in a week",
+    "hours": "12 hours a day",
+    "price": 8.33,
+    "priceUnit": "month",
+    "priceDescription": "Rs. 8.33 per month",
+    "quantity": "Unlimited",
+    "quantityLitres": null,
+    "unlimited": true,
+    "method": "Boiled/Filtered",
+    "tested": "No",
+    "consent": true,
+    "images": [
+      {
+        "src": "images/F5/image1.jpg",
+        "caption": "Raitar ukalo Tap 1 - photo 1",
+        "alt": "Photo 1 of Raitar ukalo Tap 1 in Raitar",
+        "file": "Raitarukalotap1.jpg"
+      },
+      {
+        "src": "images/F5/image2.jpg",
+        "caption": "Raitar ukalo Tap 1 - photo 2",
+        "alt": "Photo 2 of Raitar ukalo Tap 1 in Raitar",
+        "file": "Raitarukalotap2.jpg"
+      }
+    ]
+  },
+  {
+    "id": "f6",
+    "formNo": "F6",
+    "date": "2026-12-18",
+    "name": "Raitar public Tap 2 (mill)",
+    "tole": "Raitar",
+    "type": "Public Tap",
+    "availability": "Every alternate day in a week",
+    "hours": "12 hours a day",
+    "price": 8.33,
+    "priceUnit": "month",
+    "priceDescription": "Rs. 8.33 per month",
+    "quantity": "Unlimited",
+    "quantityLitres": null,
+    "unlimited": true,
+    "method": "Boiled/Filtered",
+    "tested": "No",
+    "consent": true,
+    "images": [
+      {
+        "src": "images/F6/image1.jpg",
+        "caption": "Raitar public Tap 2 (mill) - photo 1",
+        "alt": "Photo 1 of Raitar public Tap 2 (mill) in Raitar",
+        "file": "Raitarpublictap2mill1.jpg"
+      },
+      {
+        "src": "images/F6/image2.jpg",
+        "caption": "Raitar public Tap 2 (mill) - photo 2",
+        "alt": "Photo 2 of Raitar public Tap 2 (mill) in Raitar",
+        "file": "Raitarpublictap2mill2.jpg"
+      }
+    ]
+  },
+  {
+    "id": "f7",
+    "formNo": "F7",
+    "date": "2026-12-18",
+    "name": "Raitar public Tap 3",
+    "tole": "Raitar",
+    "type": "Public Tap",
+    "availability": "Every alternate day in a week",
+    "hours": "12 hours a day",
+    "price": 30,
+    "priceUnit": "month",
+    "priceDescription": "Rs. 30 per month",
+    "quantity": "Unlimited",
+    "quantityLitres": null,
+    "unlimited": true,
+    "method": "Boiled/Filtered",
+    "tested": "No",
+    "consent": true,
+    "images": [
+      {
+        "src": "images/F7/image1.jpg",
+        "caption": "Raitar public Tap 3 - photo 1",
+        "alt": "Photo 1 of Raitar public Tap 3 in Raitar",
+        "file": "Raitarpublictap3_1.jpg"
+      },
+      {
+        "src": "images/F7/image2.jpg",
+        "caption": "Raitar public Tap 3 - photo 2",
+        "alt": "Photo 2 of Raitar public Tap 3 in Raitar",
+        "file": "Raitarpublictap3_2.jpg"
+      }
+    ]
+  },
+  {
+    "id": "f8",
+    "formNo": "F8",
+    "date": "2026-12-18",
+    "name": "Bhadgaun Tap",
+    "tole": "Bhadgaun",
+    "type": "Public Tap",
+    "availability": "7 days a week",
+    "hours": "24 hours a day",
+    "price": 45,
+    "priceUnit": "month",
+    "priceDescription": "Rs. 45 per month",
+    "quantity": "Unlimited",
+    "quantityLitres": null,
+    "unlimited": true,
+    "method": "Boiled/Filtered",
+    "tested": "No",
+    "consent": true,
+    "images": [
+      {
+        "src": "images/F8/image1.jpg",
+        "caption": "Bhadgaun Tap - photo 1",
+        "alt": "Photo 1 of Bhadgaun Tap in Bhadgaun",
+        "file": "Bhadgauntap1.jpg"
+      },
+      {
+        "src": "images/F8/image2.jpg",
+        "caption": "Bhadgaun Tap - photo 2",
+        "alt": "Photo 2 of Bhadgaun Tap in Bhadgaun",
+        "file": "Bhadgauntap2.jpg"
+      }
+    ]
+  },
+  {
+    "id": "f9",
+    "formNo": "F9",
+    "date": "2026-12-18",
+    "name": "Pandit gaun Tap",
+    "tole": "Pandit gaun",
+    "type": "Public Tap",
+    "availability": "7 days a week",
+    "hours": "12 hours a day",
+    "price": 60,
+    "priceUnit": "month",
+    "priceDescription": "Rs. 60 per month",
+    "quantity": "Unlimited",
+    "quantityLitres": null,
+    "unlimited": true,
+    "method": "Boiled/Filtered",
+    "tested": "No",
+    "consent": true,
+    "images": [
+      {
+        "src": "images/F9/image1.jpg",
+        "caption": "Pandit gaun Tap - photo 1",
+        "alt": "Photo 1 of Pandit gaun Tap in Pandit gaun",
+        "file": "Panditgauntap1.jpg"
+      },
+      {
+        "src": "images/F9/image2.jpg",
+        "caption": "Pandit gaun Tap - photo 2",
+        "alt": "Photo 2 of Pandit gaun Tap in Pandit gaun",
+        "file": "Panditgauntap2.jpg"
+      }
+    ]
+  },
+  {
+    "id": "f10",
+    "formNo": "F10",
+    "date": "2026-12-19",
+    "name": "Purano Bhadgaun Tap",
+    "tole": "Purano Bhadgaun",
+    "type": "Public Tap",
+    "availability": "7 days a week",
+    "hours": "24 hours a day",
+    "price": 8.33,
+    "priceUnit": "month",
+    "priceDescription": "Rs. 8.33 per month",
+    "quantity": "Unlimited",
+    "quantityLitres": null,
+    "unlimited": true,
+    "method": "Boiled/Filtered",
+    "tested": "No",
+    "consent": true,
+    "images": [
+      {
+        "src": "images/F10/image1.jpg",
+        "caption": "Purano Bhadgaun Tap - photo 1",
+        "alt": "Photo 1 of Purano Bhadgaun Tap in Purano Bhadgaun",
+        "file": "Puranobhadgauntap1.jpg"
+      },
+      {
+        "src": "images/F10/image2.jpg",
+        "caption": "Purano Bhadgaun Tap - photo 2",
+        "alt": "Photo 2 of Purano Bhadgaun Tap in Purano Bhadgaun",
+        "file": "Puranobhadgauntap2.jpg"
+      }
+    ]
+  },
+  {
+    "id": "f11",
+    "formNo": "F11",
+    "date": "2026-12-19",
+    "name": "Chautara Tap",
+    "tole": "Pandit gaun",
+    "type": "Public Tap",
+    "availability": "7 days a week",
+    "hours": "24 hours a day",
+    "price": 45,
+    "priceUnit": "month",
+    "priceDescription": "Rs. 45 per month",
+    "quantity": "Unlimited",
+    "quantityLitres": null,
+    "unlimited": true,
+    "method": "Boiled/Filtered",
+    "tested": "No",
+    "consent": true,
+    "images": [
+      {
+        "src": "images/F11/image1.jpg",
+        "caption": "Chautara Tap - photo 1",
+        "alt": "Photo 1 of Chautara Tap in Pandit gaun",
+        "file": "Chautaratap1.jpg"
+      },
+      {
+        "src": "images/F11/image2.jpg",
+        "caption": "Chautara Tap - photo 2",
+        "alt": "Photo 2 of Chautara Tap in Pandit gaun",
+        "file": "Chautaratap2.jpg"
+      }
+    ]
+  },
+  {
+    "id": "f12",
+    "formNo": "F12",
+    "date": "2026-12-19",
+    "name": "Galmati tap 1",
+    "tole": "Galmati",
+    "type": "Public Tap",
+    "availability": "7 days a week",
+    "hours": "24 hours a day",
+    "price": 30,
+    "priceUnit": "month",
+    "priceDescription": "Rs. 30 per month",
+    "quantity": "Unlimited",
+    "quantityLitres": null,
+    "unlimited": true,
+    "method": "Boiled/Filtered",
+    "tested": "No",
+    "consent": true,
+    "images": [
+      {
+        "src": "images/F12/image1.jpg",
+        "caption": "Galmati tap 1 - photo 1",
+        "alt": "Photo 1 of Galmati tap 1 in Galmati",
+        "file": "Galmatitap1_1.jpg"
+      },
+      {
+        "src": "images/F12/image2.jpg",
+        "caption": "Galmati tap 1 - photo 2",
+        "alt": "Photo 2 of Galmati tap 1 in Galmati",
+        "file": "Galmatitap1_2.jpg"
+      }
+    ]
+  },
+  {
+    "id": "f13",
+    "formNo": "F13",
+    "date": "2026-12-19",
+    "name": "Galmati tap 2",
+    "tole": "Galmati",
+    "type": "Public Tap",
+    "availability": "7 days a week",
+    "hours": "24 hours a day",
+    "price": 30,
+    "priceUnit": "month",
+    "priceDescription": "Rs. 30 per month",
+    "quantity": "Unlimited",
+    "quantityLitres": null,
+    "unlimited": true,
+    "method": "Boiled/Filtered",
+    "tested": "No",
+    "consent": true,
+    "images": [
+      {
+        "src": "images/F13/image1.jpg",
+        "caption": "Galmati tap 2 - photo 1",
+        "alt": "Photo 1 of Galmati tap 2 in Galmati",
+        "file": "Galmatitap2_1.jpg"
+      },
+      {
+        "src": "images/F13/image2.jpg",
+        "caption": "Galmati tap 2 - photo 2",
+        "alt": "Photo 2 of Galmati tap 2 in Galmati",
+        "file": "Galmatitap2_2.jpg"
+      }
+    ]
+  },
+  {
+    "id": "f14",
+    "formNo": "F14",
+    "date": "2026-12-19",
+    "name": "Galmati tap 3",
+    "tole": "Galmati",
+    "type": "Public Tap",
+    "availability": "7 days a week",
+    "hours": "24 hours a day",
+    "price": 60,
+    "priceUnit": "month",
+    "priceDescription": "Rs. 60 per month",
+    "quantity": "Unlimited",
+    "quantityLitres": null,
+    "unlimited": true,
+    "method": "Boiled/Filtered",
+    "tested": "No",
+    "consent": true,
+    "images": [
+      {
+        "src": "images/F14/image1.jpg",
+        "caption": "Galmati tap 3 - photo 1",
+        "alt": "Photo 1 of Galmati tap 3 in Galmati",
+        "file": "Galmatitap3_1.jpg"
+      },
+      {
+        "src": "images/F14/image2.jpg",
+        "caption": "Galmati tap 3 - photo 2",
+        "alt": "Photo 2 of Galmati tap 3 in Galmati",
+        "file": "Galmatitap3_2.jpg"
+      }
+    ]
+  },
+  {
+    "id": "f15",
+    "formNo": "F15",
+    "date": "2026-12-19",
+    "name": "Nayapati chowk Tap",
+    "tole": "Nayapati chowk",
+    "type": "Public Tap",
+    "availability": "7 days a week",
+    "hours": "24 hours a day",
+    "price": 0,
+    "priceUnit": "none",
+    "priceDescription": "Nill (no price recorded)",
+    "quantity": null,
+    "quantityLitres": null,
+    "unlimited": false,
+    "method": "Boiled/Filtered",
+    "tested": "No",
+    "consent": true,
+    "images": [
+      {
+        "src": "images/F15/image1.jpg",
+        "caption": "Nayapati chowk Tap - photo 1",
+        "alt": "Photo 1 of Nayapati chowk Tap in Nayapati chowk",
+        "file": "Nayapatichowktap1.jpg"
+      },
+      {
+        "src": "images/F15/image2.jpg",
+        "caption": "Nayapati chowk Tap - photo 2",
+        "alt": "Photo 2 of Nayapati chowk Tap in Nayapati chowk",
+        "file": "Nayapatichowktap2.jpg"
+      }
+    ]
+  }
+]

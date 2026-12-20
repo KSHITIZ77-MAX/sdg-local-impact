@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Water Finder - SDG 6 Clean Water and Sanitation</title>
+  <meta name="description" content="Find local drinking water sources, their availability, prices and treatment information.">
+  <link rel="stylesheet" href="style.css">
+  <!-- Apply the saved light/dark theme immediately so the page does not flash the wrong colours -->
+  <script>try{if(JSON.parse(localStorage.getItem('wf_theme'))==='dark')document.documentElement.dataset.theme='dark';}catch(e){}</script>
+</head>
+<body>
+  <a class="skip" href="#directory">Skip to water sources</a>
+  <!-- Dark mode toggle: a small fixed button in the top-right corner. Its choice is saved in localStorage (script.js) -->
+  <button id="theme-toggle" class="theme-toggle" type="button" aria-pressed="false">Dark mode</button>
+  <main>
+    <!-- SECTION 1: HERO -->
+    <header class="hero">
+      <img src="images/hero-water.jpg" alt="Water flowing from carved stone spouts into a traditional stone water tank in Nepal">
+      <div class="hero-text">
+        <p class="brand">WATER FINDER</p>
+        <h1>Find Drinking Water Sources Near You</h1>
+        <p>Explore local drinking water sources, their availability, prices and water treatment information.</p>
+      </div>
+    </header>
+
+    <!-- SECTION 2: ABOUT SDG 6 -->
+    <section class="about" aria-labelledby="about-title">
+      <h2 id="about-title">SDG 6 and Our Local Water Problem</h2>
+      <div class="about-grid">
+        <figure>
+          <img src="images/sdg-water.jpg" alt="People with water containers queuing at a public water tap in Nepal" loading="lazy">
+          <figcaption>People queuing for water at a public tap in Nepal (stock photo, see sources.md).</figcaption>
+        </figure>
+        <div>
+          <p><strong>Sustainable Development Goal 6</strong> aims to ensure availability and sustainable management of water and sanitation for all. Clean drinking water protects health, saves time spent collecting water and supports education and livelihoods.</p>
+          <p>In our survey of 15 water sources, residents use public taps and jar-water suppliers. Some taps run only every alternate day, many are open only at set hours, some charge a monthly fee, and none of the 15 records confirms that the water has been tested. Residents therefore need one place to compare what is available. Water Finder collects this information so people can find a source quickly.</p>
+          <div class="stats-cards">
+            <div class="stat"><strong>2.1 billion</strong><span>people (1 in 4) still lacked safely managed drinking water in 2024</span></div>
+            <div class="stat"><strong>106 million</strong><span>people still drank directly from untreated surface water in 2024</span></div>
+          </div>
+          <p class="source">Source: WHO/UNICEF Joint Monitoring Programme, <cite>Progress on household drinking water, sanitation and hygiene 2000-2024</cite>, published August 2025.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: SEARCH AND FILTER -->
+    <section class="filters" aria-labelledby="filter-title">
+      <h2 id="filter-title">Search and Filter</h2>
+      <!-- The three dropdowns work independently (all start at "All"). script.js combines them with AND logic. No search button is needed. -->
+      <form id="filter-form" role="search" onsubmit="return false">
+        <div class="field wide"><label for="search">Keyword search (name or tole)</label>
+          <input id="search" type="search" placeholder="e.g. Raitar or Pasang store" autocomplete="off"></div>
+        <div class="field"><label for="tole-filter">Search by Tole</label>
+          <select id="tole-filter">
+            <option value="all">All Locations</option>
+            <option>Devi Marg</option><option>Raitar</option><option>Bhadgaun</option>
+            <option>Purano Bhadgaun</option><option>Pandit gaun</option><option>Galmati</option><option>Nayapati chowk</option>
+          </select></div>
+        <div class="field"><label for="type-filter">Water Source</label>
+          <select id="type-filter"><option value="all">All</option><option>Jar water</option><option>Public Tap</option></select></div>
+        <div class="field"><label for="avail-filter">Availability</label>
+          <select id="avail-filter"><option value="all">All</option><option>Everyday</option><option>Every alternate day a week</option></select></div>
+        <div class="field"><label for="sort">Sort</label>
+          <select id="sort">
+            <option value="original">Original order (F1-F15)</option>
+            <option value="price-asc">Price: low to high</option>
+            <option value="price-desc">Price: high to low</option>
+          </select></div>
+        <label class="check"><input id="fav-only" type="checkbox"> Saved favourites only</label>
+        <div class="actions filter-actions">
+          <button type="button" class="btn ghost" id="reset-filters">Reset / Clear Filters</button>
+          <button type="button" class="btn" id="copy-link">Copy link to this view</button>
+        </div>
+      </form>
+      <p id="copy-status" class="note" role="status"></p>
+      <p class="note">Prices use different units (per jar, per month, per units), so sorting by price is only a rough guide.</p>
+    </section>
+
+    <!-- SECTION 4: DIRECTORY -->
+    <section id="directory" aria-labelledby="dir-title">
+      <h2 id="dir-title">Water Source Directory</h2>
+      <div id="stats" class="stats-row" aria-live="polite"></div>
+      <p id="result-count" class="note" aria-live="polite"></p>
+      <p id="message" class="message" role="status" hidden></p>
+      <div id="grid" class="grid"></div>
+
+      <details class="report" id="report">
+        <summary>Report a New Water Source / Update an Existing One</summary>
+        <form id="source-form" novalidate>
+          <h3>Report a New Water Source</h3>
+          <p class="note">Changes are saved only in this browser (localStorage). Other visitors will not see them.</p>
+          <div class="form-grid">
+            <div class="field wide"><label for="f-edit">Update an existing source (optional)</label>
+              <select id="f-edit"><option value="">- New source -</option></select></div>
+            <div class="field"><label for="f-name">Name</label><input id="f-name" required><span class="err" id="e-name"></span></div>
+            <div class="field"><label for="f-tole">Tole</label><input id="f-tole" required><span class="err" id="e-tole"></span></div>
+            <div class="field"><label for="f-type">Type</label>
+              <select id="f-type"><option value="">Choose...</option><option>Jar water</option><option>Public Tap</option></select><span class="err" id="e-type"></span></div>
+            <div class="field"><label for="f-avail">Availability</label>
+              <select id="f-avail"><option>7 days a week</option><option>Every alternate day in a week</option></select></div>
+            <div class="field"><label for="f-hours">Operating hours</label><input id="f-hours" placeholder="e.g. 6 AM - 9 AM"><span class="err" id="e-hours"></span></div>
+            <div class="field"><label for="f-unit">Price type</label>
+              <select id="f-unit"><option value="none">Nil (no price)</option><option value="jar">Per jar</option><option value="month">Per month (unlimited water)</option><option value="units">Per number of units</option></select></div>
+            <div class="field"><label for="f-price">Price (Rs.)</label><input id="f-price" type="number" min="0" step="0.01"><span class="err" id="e-price"></span></div>
+            <div class="field"><label for="f-qty">Quantity (units, 1 unit = 1,000 litres)</label><input id="f-qty" type="number" min="1" step="1"><span class="err" id="e-qty"></span></div>
+            <div class="field"><label for="f-method">Treatment method</label>
+              <select id="f-method"><option>Boiled/Filtered</option><option>Safe to drink</option><option>None</option></select></div>
+            <div class="field"><label for="f-tested">Testing status</label>
+              <select id="f-tested"><option>No</option><option>Yes</option><option>Unknown</option></select></div>
+          </div>
+          <label class="check"><input id="f-consent" type="checkbox"> The owner/informant agreed to share this information</label>
+          <span class="err" id="e-consent"></span>
+          <div class="actions">
+            <button type="submit" class="btn">Save source</button>
+            <button type="button" class="btn ghost" id="reset-local">Reset my saved changes</button>
+          </div>
+          <p id="form-status" class="note" role="status"></p>
+        </form>
+      </details>
+    </section>
+
+    <!-- SECTION 5: BAR GRAPH -->
+    <section id="chart-section" aria-labelledby="chart-title">
+      <h2 id="chart-title">Water Price and Quantity Comparison</h2>
+      <!-- Chart 1: prices grouped by unit (built by renderChart in script.js) -->
+      <div id="chart"></div>
+      <!-- Chart 2: number of water sources in each tole, counted from the currently displayed list (renderToleChart) -->
+      <div class="chart-group"><h3>Number of Water Sources in Each Tole</h3><div id="tole-chart"></div></div>
+      <p class="note">Prices are only compared inside groups that use the same unit. Quantities use 1 unit = 1,000 litres. Unlimited monthly prices are not converted into litres, and one jar is taken as 20 litres (as stated by the student). "Per litre" and "per 1,000 litres" values are calculated from the recorded price and quantity.</p>
+    </section>
+  </main>
+
+  <footer><p>Web Technology (BIT60124) Assignment 1 - SDG 6. Data collected by the student in December 2026.</p></footer>
+
+  <dialog id="lightbox" aria-label="Enlarged photograph">
+    <button class="lb-close" id="lb-close" aria-label="Close enlarged photograph">&times;</button>
+    <button class="lb-nav lb-prev" id="lb-prev" aria-label="Previous photograph">&#8249;</button>
+    <figure><img id="lb-img" alt=""><figcaption id="lb-cap"></figcaption></figure>
+    <button class="lb-nav lb-next" id="lb-next" aria-label="Next photograph">&#8250;</button>
+  </dialog>
+  <script src="script.js"></script>
+</body>
+</html>
