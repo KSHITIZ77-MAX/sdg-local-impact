@@ -23,3 +23,44 @@ This feature makes it easier for users to find information about local water sou
 ## Notes
 - I can explain the code using `HOW_IT_WORKS.md`.
 - Claude tested the filters, URL sharing, dark mode and form in a simulated browser. I tested the real site, photos and GitHub Pages myself.
+
+19th December 2026 
+# ChatGPT Usage and AI Assistance Log
+
+## 1. Purpose of Using ChatGPT
+I used ChatGPT as an AI assistant to help me develop and improve my SDG 6 (Clean Water and Sanitation) website. I mainly used it for understanding website development, organising project files, writing and revising code, and improving the website's functionality.
+
+## 2. Prompts and Assistance Received
+I asked ChatGPT for assistance with:
+
+- Understanding the website requirements and project structure.
+- Organising images inside the images folder and connecting them to the correct water sources.
+- Naming images according to their respective locations and form numbers (F1–F15).
+- Updating the website using the revised water-source data collected through field surveys.
+- Improving the search and filter section using three dropdown menus: Tole, Water Source and Availability.
+- Adding features such as a CSS/HTML bar chart, dark mode with localStorage, and URL-based filtered sharing.
+- Updating NETWORK.md with DNS lookup information and an explanation of static websites.
+- Simplifying the code and adding comments to make it easier to understand and maintain.
+
+## 3. Problems Faced
+During development, I faced several challenges:
+
+- Understanding how to organise and store images correctly.
+- Learning how to name image files and connect them to the correct HTML elements.
+- Understanding how image paths work in HTML.
+- Managing multiple water-source records and updating the existing dataset.
+- Understanding how search filters work independently and together.
+- Maintaining existing website features while introducing new functionality.
+- Understanding the relationship between HTML, CSS, JavaScript and JSON files.
+
+## 4. ChatGPT's Responses and Results
+ChatGPT provided step-by-step explanations, code guidance, image-naming conventions, and a detailed revision prompt covering the required website improvements.
+
+It also explained how to organise the project files, update image references, implement dropdown filtering, and introduce additional features while preserving the existing website structure.
+
+As a result, I gained a better understanding of website development, file organisation, image management, JavaScript functionality and GitHub Pages requirements.
+
+## 5. My Contribution
+I collected the water-source information through field data collection, organised the records, provided the photographs, renamed the image files, identified website requirements and tested the website during development.
+
+ChatGPT was used as a supporting tool for coding guidance, troubleshooting, explanations and documentation. The final project reflects my own data collection, decisions and implementation work.
