@@ -4,7 +4,7 @@
 | Request | Type | Status | Size | Time |
 |---|---|---|---|---|
 | index.html | document |200|3.8 kB | 291.78 ms|
-| style.css | stylesheet |200 |3.2 kB | |74 ms
+| style.css | stylesheet |200 |3.2 kB | |74 ms|
 | script.js | script |200 | 8.4 kB | 270 ms|
 | data.json | fetch | 200 | 1.6 kb | 1.74 s |
 | hero-water.jpg | image | 200 | 251 kB | 1.53 s |
