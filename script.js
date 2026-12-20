@@ -276,38 +276,55 @@ const barRow = (label, percent, cls, text) => `
     <div class="bar-text">${esc(text)}</div>
   </div>`;
 
+// Price chart. Each group is described once in the list below (title, records, how to draw its bars).
+// Groups with no records are filtered out, and the numbers are added AFTER filtering from the position
+// in the list (index + 1), so the first group you can see is always Group 1, then 2, 3 ... with no gaps.
 const renderChart = () => {
   const recs = state.records;
-  const metered = recs.filter((r) => r.priceUnit === 'units' && r.quantityLitres);
-  const jars = recs.filter((r) => r.priceUnit === 'jar');
-  const monthly = recs.filter((r) => r.priceUnit === 'month');
-  const free = recs.filter((r) => r.priceUnit === 'none');
   const maxOf = (list, key) => Math.max(...list.map((r) => r[key]), 1);
-  let html = '';
+  const label = (r) => `${r.formNo} ${r.name}`;
 
-  if (metered.length) {
-    const maxL = maxOf(metered, 'quantityLitres');
-    const maxP = maxOf(metered, 'price');
-    html += `<div class="chart-group"><h3>Group 1: Prices for a fixed quantity (units converted to litres)</h3>
-      <h4>Quantity (litres)</h4>
-      ${metered.map((r) => barRow(`${r.formNo} ${r.name}`, (r.quantityLitres / maxL) * 100, 'qty', `${fmt(r.quantityLitres)} litres (${r.quantity})`)).join('')}
+  const groups = [
+    {
+      title: 'Prices for a fixed quantity (units converted to litres)',
+      list: recs.filter((r) => r.priceUnit === 'units' && r.quantityLitres),
+      draw: (list) => {
+        const maxL = maxOf(list, 'quantityLitres');
+        const maxP = maxOf(list, 'price');
+        return `<h4>Quantity (litres)</h4>
+      ${list.map((r) => barRow(label(r), (r.quantityLitres / maxL) * 100, 'qty', `${fmt(r.quantityLitres)} litres (${r.quantity})`)).join('')}
       <h4>Price (Rs.)</h4>
-      ${metered.map((r) => barRow(`${r.formNo} ${r.name}`, (r.price / maxP) * 100, 'metered', `${r.priceDescription} = Rs. ${fmt(r.price / (r.quantityLitres / 1000))} per 1,000 litres (calculated)`)).join('')}</div>`;
-  }
-  if (jars.length) {
-    const max = maxOf(jars, 'price');
-    html += `<div class="chart-group"><h3>Group 2: Price per 20-litre jar</h3>
-      ${jars.map((r) => barRow(`${r.formNo} ${r.name}`, (r.price / max) * 100, 'jar', `${r.priceDescription} (${r.quantityLitres} litres) = Rs. ${fmt(r.price / r.quantityLitres)} per litre (calculated)`)).join('')}</div>`;
-  }
-  if (monthly.length) {
-    const max = maxOf(monthly, 'price');
-    html += `<div class="chart-group"><h3>Group 3: Monthly price for unlimited quantity</h3>
-      ${monthly.map((r) => barRow(`${r.formNo} ${r.name}`, (r.price / max) * 100, 'month', `Unlimited quantity - ${r.priceDescription}`)).join('')}</div>`;
-  }
-  if (free.length) {
-    html += `<div class="chart-group"><h3>Group 4: No price recorded ("Nill")</h3>
-      <ul class="free-list">${free.map((r) => `<li>${esc(r.formNo)} ${esc(r.name)}</li>`).join('')}</ul></div>`;
-  }
+      ${list.map((r) => barRow(label(r), (r.price / maxP) * 100, 'metered', `${r.priceDescription} = Rs. ${fmt(r.price / (r.quantityLitres / 1000))} per 1,000 litres (calculated)`)).join('')}`;
+      }
+    },
+    {
+      title: 'Price per 20-litre jar',
+      list: recs.filter((r) => r.priceUnit === 'jar'),
+      draw: (list) => {
+        const max = maxOf(list, 'price');
+        return list.map((r) => barRow(label(r), (r.price / max) * 100, 'jar', `${r.priceDescription} (${r.quantityLitres} litres) = Rs. ${fmt(r.price / r.quantityLitres)} per litre (calculated)`)).join('');
+      }
+    },
+    {
+      title: 'Monthly price for unlimited quantity',
+      list: recs.filter((r) => r.priceUnit === 'month'),
+      draw: (list) => {
+        const max = maxOf(list, 'price');
+        return list.map((r) => barRow(label(r), (r.price / max) * 100, 'month', `Unlimited quantity - ${r.priceDescription}`)).join('');
+      }
+    },
+    {
+      title: 'No price recorded ("Nill")',
+      list: recs.filter((r) => r.priceUnit === 'none'),
+      draw: (list) => `<ul class="free-list">${list.map((r) => `<li>${esc(r.formNo)} ${esc(r.name)}</li>`).join('')}</ul>`
+    }
+  ];
+
+  const html = groups
+    .filter(({ list }) => list.length)                       // keep only groups that have data
+    .map(({ title, list, draw }, index) =>                   // index restarts at 0 for the first VISIBLE group
+      `<div class="chart-group"><h3>Group ${index + 1}: ${title}</h3>\n      ${draw(list)}</div>`)
+    .join('');
   $('chart').innerHTML = html || '<p>No data to chart.</p>';
 };
 
