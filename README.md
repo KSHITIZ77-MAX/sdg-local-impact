@@ -2,8 +2,8 @@
 
 Web Technology (BIT60124) Assignment 1. A single-page website that helps residents find drinking water sources in their area. It lists 15 surveyed sources (F1-F15) with location, type, availability, hours, price, treatment, testing status and two photos each.
 
-**Live site:** [paste your GitHub Pages link here]
-**Repository:** [paste your repo link here]
+**Live site:** https://kshitiz77-max.github.io/sdg-local-impact/
+**Repository:** https://github.com/KSHITIZ77-MAX/sdg-local-impact
 
 ## Technology
 HTML5, CSS3, vanilla JavaScript (ES6+), JSON and localStorage. No frameworks or libraries.
