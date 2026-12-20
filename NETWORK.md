@@ -9,7 +9,15 @@
 | data.json | fetch | 200 | 1.6 kb | 1.74 s |
 | hero-water.jpg | image | 200 | 251 kB | 1.53 s |
 
-`data.json` is loaded by `fetch()` in `loadRecords()` in script.js. Add what you observed (status codes, largest files, caching).
+`data.json` is loaded by `fetch()` in `loadRecords()` in script.js.Observed with "Disable cache" ticked in Chrome DevTools:
+
+- **Status codes:** All five files returned 200 OK. With the cache on, the browser got 304 Not Modified for unchanged files.
+- **Total load:** 36 requests and about 7.2 MB transferred. 32 of the requests are images, and they make up almost all of the page weight (about 7,184 kB).
+- **Largest files:** The photos (each about 190 to 290 kB) are far bigger than index.html, style.css, script.js or data.json. hero-water.jpg is 251 kB, and sdg-water.jpg is the largest at 289 kB.
+- **Slowest small file:** data.json took 1.74 s even though it is only 1.6 kB. It is requested by script.js (line 29) after the script runs.
+- **Caching:** GitHub Pages sends Cache-Control: max-age=600, so the browser may reuse files for 10 minutes. X-Cache showed MISS because the cache was disabled.
+- **Protocol and server:** Served over HTTPS using HTTP/2 (h2) by GitHub.com. The HTML is compressed with gzip.
+
 
 ## 2. DNS lookup for my github.io host
 Command (replace with your real GitHub username, i.e. the host of your GitHub Pages link):
